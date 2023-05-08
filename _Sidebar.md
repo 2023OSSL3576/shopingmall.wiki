@@ -6,7 +6,7 @@
 
 ### 2. 협업
 * [개발일지](https://github.com/2023OSSL3576/shopingmall/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
-* [협업 약속](https://github.com/2023OSSL3576/shopingmall/wiki/%ED%98%91%EC%97%85-%EC%BB%A8%EB%B2%A4%EC%85%98)
+* [협업 약속](https://github.com/2023OSSL3576/shopingmall/wiki/%ED%98%91%EC%97%85-%EC%95%BD%EC%86%8D)
 * [프로젝트 참여자](https://github.com/2023OSSL3576/shopingmall/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 ### 3. 디자인
