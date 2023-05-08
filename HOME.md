@@ -5,4 +5,7 @@
 <div align="center">
 
 # 장바구니를 통해 빠르게 온라인 쇼핑을 즐겨보세요
+
+<div align="center">
+
 ### 할인과 함께 쇼핑을 즐겨보아요
