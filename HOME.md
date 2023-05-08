@@ -23,7 +23,7 @@
 
 ## 3. 디자인 
 
-- UX
+- [UX](https://github.com/2023OSSL3576/shopingmall/wiki/UX)
 
 ## 4. 회고
 
