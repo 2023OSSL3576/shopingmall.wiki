@@ -13,3 +13,4 @@
 * [UX](https://github.com/2023OSSL3576/shopingmall/wiki/UX)
 
 ### 4. 회고
+* [회고](https://github.com/2023OSSL3576/shopingmall/wiki/%ED%9A%8C%EA%B3%A0)
