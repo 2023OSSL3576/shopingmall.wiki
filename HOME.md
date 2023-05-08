@@ -15,4 +15,13 @@
 - 기능구현
 - 사용방법
 
-## 2. 
+## 2. 협업
+
+## 3. 디자인 
+
+## 4. 회고
+
+## made by 
+
+### 곽동우 [GoldenWo1f GITHUB LINK](https://github.com/GoldenWo1f)
+### 김민서 [csee22-076 GITHUB LINK](https://github.com/csee22-076)
