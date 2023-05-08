@@ -10,5 +10,6 @@
 * [프로젝트 참여자](https://github.com/2023OSSL3576/shopingmall/wiki/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%B0%B8%EC%97%AC%EC%9E%90)
 
 ### 3. 디자인
+* [UX](https://github.com/2023OSSL3576/shopingmall/wiki/UX)
 
 ### 4. 회고
