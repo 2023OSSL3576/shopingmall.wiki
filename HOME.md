@@ -17,7 +17,7 @@
 
 ## 2. 협업
 
-- 개발일지
+- [개발일지](https://github.com/2023OSSL3576/shopingmall/wiki/%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80)
 - 협업 약속
 - 참여자
 
