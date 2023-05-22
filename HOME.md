@@ -13,7 +13,7 @@
 
 - [#basket 서비스에 관하여](https://github.com/2023OSSL3576/shopingmall/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
 - [기능구현](https://github.com/2023OSSL3576/shopingmall/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
-- [사용방법](https://github.com/2023OSSL3576/shopingmall/wiki/%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
+- [MD_사용방법](https://github.com/2023OSSL3576/shopingmall/wiki/%EC%82%AC%EC%9A%A9%EB%B0%A9%EB%B2%95)
 
 ## 2. 협업
 
